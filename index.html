@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbonização do Campo: O Impacto na Agricultura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Carbonização do Campo</h1>
+            <p>Como a agricultura sustentável e o sequestro de carbono transformam o meio ambiente</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="info-section">
+            <h2>O que é a Carbonização do Campo?</h2>
+            <p>A "carbonização" positiva ou o sequestro de carbono no campo refere-se ao processo de capturar o dióxido de carbono (CO₂) da atmosfera e armazená-lo no solo e na biomassa vegetal. Práticas como o plantio direto, rotação de culturas e sistemas agroflorestais transformam o solo agrícola em um poderoso aliado contra o aquecimento global.</p>
+        </section>
+
+        <section class="cards-section">
+            <h2>Principais Impactos Positivos</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <h3>Melhoria do Solo</h3>
+                    <p>O aumento da matéria orgânica rica em carbono melhora a estrutura do solo, a retenção de água e a fertilidade natural.</p>
+                </div>
+                <div class="card">
+                    <h3>Redução do Efeito Estufa</h3>
+                    <p>Ao fixar o carbono na terra, evita-se que toneladas de gases poluentes permaneçam retidas na atmosfera.</p>
+                </div>
+                <div class="card">
+                    <h3>Biodiversidade</h3>
+                    <p>Solos ricos em carbono sustentam uma maior diversidade de microrganismos, insetos e polinizadores essenciais.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="interactive-section">
+            <h2>Simulador de Impacto Registo de Carbono</h2>
+            <p>Insira a área estimada da propriedade (em hectares) para ver o potencial estimado de sequestro de carbono anual com o manejo correto.</p>
+            
+            <div class="form-group">
+                <label for="hectares">Hectares de terra manejada:</label>
+                <input type="number" id="hectares" placeholder="Ex: 50" min="0">
+                <button id="btn-calcular">Calcular Impacto</button>
+            </div>
+
+            <div id="resultado" class="hidden">
+                <h3>Resultado Estimado:</h3>
+                <p>Sua área pode sequestrar aproximadamente <strong id="toneladas">0</strong> toneladas de CO₂ por ano.</p>
+                <p id="equivalencia"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Consciência Ambiental no Campo. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
